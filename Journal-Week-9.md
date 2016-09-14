@@ -1,19 +1,4 @@
-Skip to content
-This repository
-Search
-Pull requests
-Issues
-Gist
- @wiseguy16
- Unwatch 1
-  Star 0
-  Fork 0 wiseguy16/wiseguy16.github.io
- Code  Issues 0  Pull requests 0  Projects 0  Wiki  Pulse  Graphs  Settings
-Branch: Journal-Week-9 Find file Copy pathwiseguy16.github.io/Journal-Week-9
-0a0ff34  a minute ago
-@wiseguy16 wiseguy16 Update Journal-Week-9
-1 contributor
-RawBlameHistory     33 lines (28 sloc)  3.01 KB
+
 Journal Week 9
 
 As our lectures are coming to an end and we begin to start our final projects, I think back over my projects from the last
